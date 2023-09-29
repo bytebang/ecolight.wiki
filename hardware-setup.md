@@ -18,5 +18,9 @@ Go to the Downloads folder, extract the ZIP file, and open it. Right-click on th
 
 Return to https://web.esphome.io/. Click on 'connect' again, and your ESP should be displayed. Select the ESP, and you will be redirected to this website. Click on 'Prepare for first use' and then on 'install.'
 
+![image](https://github.com/bytebang/ecolight/assets/123248135/f9a4d84c-7e91-4e7d-9942-1185faa2b2c9)
+
+If this window appears, then everything has worked. 
+
 
 
