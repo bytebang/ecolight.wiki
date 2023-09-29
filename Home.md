@@ -9,7 +9,9 @@ Welcome to the ecolight wiki!
 * Set up the hardware with esp.home: [[hardware-setup]]
 * [Install esphome](https://esphome.io/guides/getting_started_command_line.html) on your machine to get the further configuration done. 
 
-Warning: Note that on macOS Docker [can not pass USB devices through](https://github.com/moby/hyperkit/issues/149). You will not be able to flash ESP devices through USB on Mac, all other features will work.
+> **Note**
+> Note that on macOS Docker [can not pass USB devices through](https://github.com/moby/hyperkit/issues/149). You will not be able to flash ESP devices through USB on Mac, all other features will work.
+
 
 ## Aggregator related
 
