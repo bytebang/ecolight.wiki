@@ -2,8 +2,10 @@ Welcome to the ecolight wiki!
 
 # How to set up the system:
 
-## Hardware related 
+<img src="https://www.lilygo.cc/cdn/shop/products/lora_v1.0_8.jpg" width=20% height=20%>
 
+## Hardware related 
+* Buy supported hardware like the [LilyGo LoRa32](https://www.lilygo.cc/products/lora32-v1-0-lora-868mhz-915mhz)
 * Set up the hardware with esp.home: [[hardware-setup]]
 
 ## Aggregator related
