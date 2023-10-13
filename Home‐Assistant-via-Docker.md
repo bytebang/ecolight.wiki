@@ -32,9 +32,9 @@ If you are using **Google Chrome** it should look like this:
 <img width="1792" alt="Bildschirmfoto 2023-09-29 um 10 37 06" src="https://github.com/bytebang/ecolight/assets/80470097/8120ffe5-a807-4dac-a691-078cf4ab0f6e">
 ## Configurate Web Interface of Home-Assistant
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 53 51" src="https://github.com/bytebang/ecolight/assets/80470097/4d8bd6bf-8102-46f1-988f-c5eed3201a3c">
-<img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 54 31" src="https://github.com/bytebang/ecolight/assets/80470097/c1bf6bfd-30f0-4713-a0d7-c7bcf110e5c5">
-<img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 54 16" src="https://github.com/bytebang/ecolight/assets/80470097/92c0caa4-ff93-4049-8312-3873a0b48540">
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 55 39" src="https://github.com/bytebang/ecolight/assets/80470097/e1465915-e1cc-4197-b782-13415cc9dc77">
+<img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 54 16" src="https://github.com/bytebang/ecolight/assets/80470097/92c0caa4-ff93-4049-8312-3873a0b48540">
+<img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 54 31" src="https://github.com/bytebang/ecolight/assets/80470097/c1bf6bfd-30f0-4713-a0d7-c7bcf110e5c5">
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 56 00" src="https://github.com/bytebang/ecolight/assets/80470097/9e023f1d-9db2-4387-8811-57a154edf288">
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 57 17" src="https://github.com/bytebang/ecolight/assets/80470097/587b3901-46d2-4223-9282-bd5c98a075d9">
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 57 24" src="https://github.com/bytebang/ecolight/assets/80470097/417a98c8-ad8d-4a83-89af-32789a89b508">
