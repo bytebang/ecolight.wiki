@@ -31,12 +31,20 @@ If you are using **Safari** it should look like this:
 If you are using **Google Chrome** it should look like this:
 <img width="1792" alt="Bildschirmfoto 2023-09-29 um 10 37 06" src="https://github.com/bytebang/ecolight/assets/80470097/8120ffe5-a807-4dac-a691-078cf4ab0f6e">
 ## Configurate Web Interface of Home-Assistant
+After clicking on "Mein Smart Home erstellen" this window should appear:
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 53 51" src="https://github.com/bytebang/ecolight/assets/80470097/4d8bd6bf-8102-46f1-988f-c5eed3201a3c">
+Now you have to fill in your data (name, username, password) that you want to use to login to Home Assistant. In this example we used Admin as name, admin as username and 1234 as password. After confirming the password you can click on "Benutzerkonto anlegen":
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 55 39" src="https://github.com/bytebang/ecolight/assets/80470097/e1465915-e1cc-4197-b782-13415cc9dc77">
+Now you have to fill in where you are from:
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 54 16" src="https://github.com/bytebang/ecolight/assets/80470097/92c0caa4-ff93-4049-8312-3873a0b48540">
+In our example we used Leoben. If you choose the your city from the dropdownmenu you can click on "Weiter":
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 54 31" src="https://github.com/bytebang/ecolight/assets/80470097/c1bf6bfd-30f0-4713-a0d7-c7bcf110e5c5">
+Now you have to select which data and statistics should be send to the Home Assistant Team to improve Home Assistant:
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 56 00" src="https://github.com/bytebang/ecolight/assets/80470097/9e023f1d-9db2-4387-8811-57a154edf288">
+At this Window just click on "Fertig" to complete the configuration:
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 57 17" src="https://github.com/bytebang/ecolight/assets/80470097/587b3901-46d2-4223-9282-bd5c98a075d9">
+Now you have to login with the credentials you specified before and click on "Anmeldung":
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 57 24" src="https://github.com/bytebang/ecolight/assets/80470097/417a98c8-ad8d-4a83-89af-32789a89b508">
+This is the Homescreen of Home Assistant:
 <img width="1792" alt="Bildschirmfoto 2023-10-13 um 10 57 33" src="https://github.com/bytebang/ecolight/assets/80470097/52b4c0b9-cf84-4ba9-b2ee-358766f6bce4">
 
